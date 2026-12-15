@@ -12,7 +12,6 @@
 .header__links-list {
   display: flex;
   gap: 32px;
-  align-items: center;
 }
 
 .header__links-list-item {
@@ -59,6 +58,7 @@
 
 .header__address {
   justify-self: end;
+  align-items: flex-end;
 }
 
 .cover {
@@ -125,7 +125,6 @@
   border: 1px solid #fff;
   padding: 12px 32px;
   color: #fff;
-  font-weight: 500;
   font-size: 22px;
   line-height: 26px;
   text-transform: uppercase;
@@ -212,7 +211,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  padding: 120px 24px;
+  padding: 0 24px 120px;
 }
 
 .about__column {
