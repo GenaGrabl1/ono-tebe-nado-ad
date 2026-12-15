@@ -2,7 +2,7 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 92px 50px 96px;
+  padding: 28px 50px;
 }
 
 .header__menu {
@@ -58,12 +58,15 @@
 
 .header__address {
   justify-self: end;
-  align-items: flex-end;
+  align-items: flex-start;
 }
 
 .cover {
   position: relative;
   z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   min-height: 757px;
   padding: 165px 50px 50px;
   color: #fff;
@@ -82,7 +85,6 @@
 .cover__title {
   display: flex;
   flex-direction: column;
-  margin-bottom: 145px;
   font-weight: 700;
   font-size: 100px;
   line-height: 115px;
@@ -234,8 +236,7 @@
 }
 
 .about__title {
-  margin-top: 100px;
-  margin-bottom: 102px;
+  margin: 100px 0 24px;
   font-size: 40px;
   line-height: 46px;
   text-transform: uppercase;
